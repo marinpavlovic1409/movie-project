@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "title": "The Shawshank Redemption",
+    "year": 1994,
+    "genre": "Drama",
+    "description": "Priča o nadi i prijateljstvu u zatvoru.",
+    "rating": 9.3
+  },
+  {
+    "id": 2,
+    "title": "The Godfather",
+    "year": 1972,
+    "genre": "Crime",
+    "description": "Saga o mafijaškoj obitelji Corleone.",
+    "rating": 9.2
+  },
+  {
+    "id": 3,
+    "title": "The Dark Knight",
+    "year": 2008,
+    "genre": "Action",
+    "description": "Batman se suočava s Jokerom u Gothamu.",
+    "rating": 9.0
+  },
+  {
+    "id": 4,
+    "title": "Inception",
+    "year": 2010,
+    "genre": "Sci-Fi",
+    "description": "Krađa ideja kroz snove.",
+    "rating": 8.8
+  },
+  {
+    "id": 5,
+    "title": "Fight Club",
+    "year": 1999,
+    "genre": "Drama",
+    "description": "Psihološki film o identitetu i društvu.",
+    "rating": 8.8
+  },
+  {
+    "id": 6,
+    "title": "Forrest Gump",
+    "year": 1994,
+    "genre": "Drama",
+    "description": "Životne priče Forresta Gumpa.",
+    "rating": 8.8
+  },
+  {
+    "id": 7,
+    "title": "Pulp Fiction",
+    "year": 1994,
+    "genre": "Crime",
+    "description": "Isprepletene priče kriminalnog podzemlja.",
+    "rating": 8.9
+  },
+  {
+    "id": 8,
+    "title": "The Matrix",
+    "year": 1999,
+    "genre": "Sci-Fi",
+    "description": "Stvarnost nije ono što se čini.",
+    "rating": 8.7
+  },
+  {
+    "id": 9,
+    "title": "Interstellar",
+    "year": 2014,
+    "genre": "Sci-Fi",
+    "description": "Putovanje kroz svemir i vrijeme.",
+    "rating": 8.6
+  },
+  {
+    "id": 10,
+    "title": "Gladiator",
+    "year": 2000,
+    "genre": "Action",
+    "description": "Rimski general traži osvetu.",
+    "rating": 8.5
+  },
+  {
+    "id": 11,
+    "title": "The Lion King",
+    "year": 1994,
+    "genre": "Animation",
+    "description": "Priča o lavu Simbi.",
+    "rating": 8.5
+  },
+  {
+    "id": 12,
+    "title": "Titanic",
+    "year": 1997,
+    "genre": "Romance",
+    "description": "Ljubavna priča na tragičnom brodu.",
+    "rating": 7.9
+  },
+  {
+    "id": 13,
+    "title": "Avatar",
+    "year": 2009,
+    "genre": "Fantasy",
+    "description": "Svijet Pandore i sukob kultura.",
+    "rating": 7.8
+  },
+  {
+    "id": 14,
+    "title": "The Avengers",
+    "year": 2012,
+    "genre": "Action",
+    "description": "Superjunaci spašavaju svijet.",
+    "rating": 8.0
+  },
+  {
+    "id": 15,
+    "title": "Joker",
+    "year": 2019,
+    "genre": "Drama",
+    "description": "Priča o nastanku Jokera.",
+    "rating": 8.4
+  },
+  {
+    "id": 16,
+    "title": "The Wolf of Wall Street",
+    "year": 2013,
+    "genre": "Biography",
+    "description": "Uspon i pad burzovnog mešetara.",
+    "rating": 8.2
+  },
+  {
+    "id": 17,
+    "title": "The Silence of the Lambs",
+    "year": 1991,
+    "genre": "Thriller",
+    "description": "Lov na serijskog ubojicu.",
+    "rating": 8.6
+  },
+  {
+    "id": 18,
+    "title": "Saving Private Ryan",
+    "year": 1998,
+    "genre": "War",
+    "description": "Spašavanje vojnika u Drugom svjetskom ratu.",
+    "rating": 8.6
+  },
+  {
+    "id": 19,
+    "title": "Se7en",
+    "year": 1995,
+    "genre": "Thriller",
+    "description": "Ubojstva temeljena na sedam smrtnih grijeha.",
+    "rating": 8.6
+  },
+  {
+    "id": 20,
+    "title": "Parasite",
+    "year": 2019,
+    "genre": "Drama",
+    "description": "Socijalna satira o klasnim razlikama.",
+    "rating": 8.5
+  }
+]
